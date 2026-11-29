@@ -991,6 +991,42 @@ Author: mlgm
 Icon: https://mlgm66.github.io/icon/clippa.png
 Name: Clippa
 
+Package: com.mlgm.clippa
+Version: 1.2
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 5388
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Filename: ./debs/rootless/com.mlgm.clippa_1.2_iphoneos-arm64.deb
+Size: 811092
+MD5sum: cba50680c70e05c6e047830eec329992
+SHA1: 335ac62e0089d34022d404ef0a559cd5ac4b3956
+SHA256: dc72136311ab8910b34a71376bd6cf933cbd3e1cef60d2767724de243e3ddd35
+Section: Tweaks
+Priority: optional
+Description: 截图与悬浮贴图工具。
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+Name: Clippa
+
+Package: com.mlgm.clippa
+Version: 1.2
+Architecture: iphoneos-arm64e
+Maintainer: mlgm
+Installed-Size: 5404
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Filename: ./debs/roothide/com.mlgm.clippa_1.2_iphoneos-arm64e.deb
+Size: 814472
+MD5sum: 6431bbe271b64f05ebf3894a6cee2ec9
+SHA1: 5c0af18778101fbbeca07ebb8537992eccc6ca1f
+SHA256: b853a27429703dc183b6a5f2d0208a43c121ca33ff7f7e249363a2bdcf2bdf19
+Section: Tweaks
+Priority: optional
+Description: 截图与悬浮贴图工具。
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+Name: Clippa
+
 Package: com.mlgm.clippa.shells
 Version: 1.0
 Architecture: iphoneos-arm64
