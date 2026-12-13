@@ -1063,6 +1063,42 @@ Author: mlgm
 Icon: https://mlgm66.github.io/icon/clippa.png
 Name: Clippa
 
+Package: com.mlgm.clippa
+Version: 1.2.1
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 5368
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Filename: ./debs/rootless/com.mlgm.clippa_1.2.1_iphoneos-arm64.deb
+Size: 806468
+MD5sum: 01ef0141fe441c8534ee5a8081580015
+SHA1: ce7d1d1972813be96441857f96b005f4542a85e4
+SHA256: e838b955d99af2d49a27225949bcc8007e1c63b88a29ab349db9896c7dbe9c79
+Section: Tweaks
+Priority: optional
+Description: 截图与悬浮贴图工具。
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+Name: Clippa
+
+Package: com.mlgm.clippa
+Version: 1.2.1
+Architecture: iphoneos-arm64e
+Maintainer: mlgm
+Installed-Size: 5372
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Filename: ./debs/roothide/com.mlgm.clippa_1.2.1_iphoneos-arm64e.deb
+Size: 807304
+MD5sum: 18f03dcc08c25d43ee80c0b3fc104fcf
+SHA1: 562850f3b5d679cb65a5fe66caffd1b6394c5bcf
+SHA256: 37b7b0ab6c599029cdced7ed0bb53f8b011cb357c8ed993db29087280d37d007
+Section: Tweaks
+Priority: optional
+Description: 截图与悬浮贴图工具。
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+Name: Clippa
+
 Package: com.mlgm.clippa.shells
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -2064,6 +2100,40 @@ Author: mlgm
 Icon: https://mlgm66.github.io/icon/idata.png
 Name: iData
 
+Package: com.mlgm.idata
+Version: 1.3.8
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 8096
+Depends: firmware (>= 15.0), apt, dpkg
+Filename: ./debs/rootless/com.mlgm.idata_1.3.8_iphoneos-arm64.deb
+Size: 2487010
+MD5sum: b4f7cfb94c88f01f5353b5945205162e
+SHA1: c8766b1746f3f309b9dffa7ec13c886368ad10e8
+SHA256: f7476ff592358fde0404e0dbc5c120b180ade7663ea8ae145367afb30fc99e65
+Section: Applications
+Description: 应用、插件数据管理工具，一键备份/恢复
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/idata.png
+Name: iData
+
+Package: com.mlgm.idata
+Version: 1.3.8
+Architecture: iphoneos-arm64e
+Maintainer: mlgm
+Installed-Size: 8096
+Depends: firmware (>= 15.0), apt, dpkg, roothide
+Filename: ./debs/roothide/com.mlgm.idata_1.3.8_iphoneos-arm64e.deb
+Size: 2486740
+MD5sum: 67f559df3d44a97321c0ab062ee4e574
+SHA1: a759266e049b3ee8c329ff4d0d7b9982d74f2b10
+SHA256: 7a83a13de253f9c6671b3c36379242b7f1a1db93428ff6d40976917ba3764500
+Section: Applications
+Description: 应用、插件数据管理工具，一键备份/恢复
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/idata.png
+Name: iData
+
 Package: com.mlgm.ilog
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -2228,6 +2298,40 @@ Size: 1559330
 MD5sum: cd74b4bb33143561eb70f7e16d499483
 SHA1: d579309bcc988a83a74b016b941cd08ce58c64e1
 SHA256: abbf50f98a7ade0721867ca8826fa26593bbf28b705806562cf48fab86a20587
+Section: Applications
+Description: 查看、预览、分享和清理 iOS 日志
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/ilog.png
+Name: iLog
+
+Package: com.mlgm.ilog
+Version: 1.3.2
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 2428
+Depends: firmware (>= 15.0)
+Filename: ./debs/rootless/com.mlgm.ilog_1.3.2_iphoneos-arm64.deb
+Size: 1540330
+MD5sum: 08f6c674968925f165b168b654a8c83c
+SHA1: d56905f97fd0f3d4cd5aa4bc8b00f2ebbf5c2b2d
+SHA256: 6841e507b129692dbcf1f4b18c37ad879c2cdf9763da018050c72c42157a6205
+Section: Applications
+Description: 查看、预览、分享和清理 iOS 日志
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/ilog.png
+Name: iLog
+
+Package: com.mlgm.ilog
+Version: 1.3.2
+Architecture: iphoneos-arm64e
+Maintainer: mlgm
+Installed-Size: 2428
+Depends: firmware (>= 15.0)
+Filename: ./debs/roothide/com.mlgm.ilog_1.3.2_iphoneos-arm64e.deb
+Size: 1540304
+MD5sum: 0abc672415b0d7c0e882684ac26ddcec
+SHA1: b8497f4fbd0266829d271b2f5c550cef6d96331d
+SHA256: b90a7b5570720dd03a7aeb10fbfb2528b83836298022b5e5ede25d3de3fc08b7
 Section: Applications
 Description: 查看、预览、分享和清理 iOS 日志
 Author: mlgm
@@ -3438,6 +3542,40 @@ Icon: https://mlgm66.github.io/icon/kayoko.png
 Name: Kayoko
 Sileodepiction: https://mlgm66.github.io/depictions/com.mlgm.kayoko/depiction.json
 
+Package: com.mlgm.mobileuse
+Version: 1.0.8
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 4552
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader (>= 2.2.3), ldid
+Filename: ./debs/rootless/com.mlgm.mobileuse_1.0.8_iphoneos-arm64.deb
+Size: 1394342
+MD5sum: 76361721f468a1eecfc2079a467c2a12
+SHA1: 25a560fda68d7c345176520d538628765acc83a7
+SHA256: 91e1753a9aa20675bfd1abf9459b1f70a9f002729c57632b4a8e245196a5127d
+Section: Tweaks
+Description: 让 AI 智能体操控设备，查看界面、点击控件、输入文字、自动化调试。
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/mobile-use.png
+Name: Mobile Use
+
+Package: com.mlgm.mobileuse
+Version: 1.0.8
+Architecture: iphoneos-arm64e
+Maintainer: mlgm
+Installed-Size: 4536
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader (>= 2.2.3), ldid
+Filename: ./debs/roothide/com.mlgm.mobileuse_1.0.8_iphoneos-arm64e.deb
+Size: 1392376
+MD5sum: 87af477825003ae7f723e78721e37c12
+SHA1: 9e15bfcfd9d534ccbbf0fe5f11c0b7929e7d4407
+SHA256: 3240b1c725b48ae8db4dc7b04c3e789e92ea6a3587d39129d1b4cecb2b2ebff7
+Section: Tweaks
+Description: 让 AI 智能体操控设备，查看界面、点击控件、输入文字、自动化调试。
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/mobile-use.png
+Name: Mobile Use
+
 Package: com.mlgm.prefnest
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -4256,6 +4394,50 @@ Size: 288390
 MD5sum: 0a036323c728b72ca71e73b123f456eb
 SHA1: f882243eb46d58c457b915e059992ece2805ede3
 SHA256: e25c06b091074e6bb6ce53dae415d95aadd62d0515ee8dcc41ba35b3ec08be74
+Section: Tweaks
+Priority: optional
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Author: mlgm
+Dev: mlgm
+Icon: https://mlgm66.github.io/icon/pullover.png
+Name: PullOver X
+Sileodepiction: https://mlgm66.github.io/depictions/com.mlgm.pulloverx/depiction.json
+
+Package: com.mlgm.pulloverx
+Version: 2.0
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 1924
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader (>= 2.2.3), com.opa334.altlist
+Conflicts: com.c1d3r.pulloverpro
+Replaces: com.c1d3r.pulloverpro
+Filename: ./debs/rootless/com.mlgm.pulloverx_2.0_iphoneos-arm64.deb
+Size: 583644
+MD5sum: f0ed0624ea8a2f570da9a3694bec99d4
+SHA1: 90de4c75eae1389984028984ad73356a229e5ef0
+SHA256: 0bf939522e4ab47a05cc876f1e2e2b0d8df5a2ba4fd0b5ea402be6ec98f02e9e
+Section: Tweaks
+Priority: optional
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Author: mlgm
+Dev: mlgm
+Icon: https://mlgm66.github.io/icon/pullover.png
+Name: PullOver X
+Sileodepiction: https://mlgm66.github.io/depictions/com.mlgm.pulloverx/depiction.json
+
+Package: com.mlgm.pulloverx
+Version: 2.0
+Architecture: iphoneos-arm64e
+Maintainer: mlgm
+Installed-Size: 1904
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader (>= 2.2.3), com.opa334.altlist
+Conflicts: com.c1d3r.pulloverpro
+Replaces: com.c1d3r.pulloverpro
+Filename: ./debs/roothide/com.mlgm.pulloverx_2.0_iphoneos-arm64e.deb
+Size: 579980
+MD5sum: 2306f30ef66e851ff03c001efcbdb72e
+SHA1: 47ca34433cbf680982e9fef8400693761585cb51
+SHA256: 5f99192c6380edd0d5eccfb6bf57a754f57bb8f4599f6b4cd905e773dac07054
 Section: Tweaks
 Priority: optional
 Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改

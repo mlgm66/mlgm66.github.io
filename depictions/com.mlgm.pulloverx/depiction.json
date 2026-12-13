@@ -28,6 +28,10 @@
             {
               "accessibilityText": "图 3",
               "url": "https://mlgm66.github.io/depictions/com.mlgm.pulloverx/3.png"
+            },
+            {
+              "accessibilityText": "图 4",
+              "url": "https://mlgm66.github.io/depictions/com.mlgm.pulloverx/4.png"
             }
           ]
         },
@@ -54,7 +58,7 @@
         },
         {
           "class": "DepictionTableTextView",
-          "text": "iOS 14.0–26.0.1",
+          "text": "iOS 15.0–26.0.1",
           "title": "支持系统"
         }
       ]
@@ -63,6 +67,17 @@
       "class": "DepictionStackView",
       "tabname": "更新",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "2.0",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "增加了一些功能，优化了一些性能，移除了iOS14的支持",
+          "useRawFormat": true
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "1.7",
