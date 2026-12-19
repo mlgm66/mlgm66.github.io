@@ -69,13 +69,24 @@
       "views": [
         {
           "class": "DepictionSubheaderView",
+          "title": "2.0.1",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "解决了一些已知的问题。",
+          "useRawFormat": true
+        },
+        {
+          "class": "DepictionSubheaderView",
           "title": "2.0",
           "useBoldText": true,
           "useBottomMargin": false
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "增加了一些功能，优化了一些性能，移除了iOS14的支持",
+          "markdown": "增加了一些功能，优化了一些性能，移除了iOS14的支持。",
           "useRawFormat": true
         },
         {

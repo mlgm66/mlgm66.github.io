@@ -1683,6 +1683,46 @@ Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 Icon: https://mlgm66.github.io/icon/fila.png
 Name: Fila
 
+Package: com.mlgm.fila
+Version: 1.2.4
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 101024
+Depends: firmware (>= 15.0), uikittools, launchctl
+Conflicts: wiki.qaq.fila
+Replaces: wiki.qaq.fila
+Filename: ./debs/rootless/com.mlgm.fila_1.2.4_iphoneos-arm64.deb
+Size: 25496990
+MD5sum: 6129b0b503c35501367d3f32d485d31d
+SHA1: 2a4835ee0fc7f59474f912bd5038ce6cf6d3c2a8
+SHA256: 194e919c2ea71bb5987b0a0b18c6faf51640f53eb2777f14eff2d4447288790b
+Section: Utilities
+Priority: optional
+Description: Fila 文件管理器典藏版
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Icon: https://mlgm66.github.io/icon/fila.png
+Name: Fila
+
+Package: com.mlgm.fila
+Version: 1.2.4
+Architecture: iphoneos-arm64e
+Maintainer: mlgm
+Installed-Size: 101024
+Depends: firmware (>= 15.0), uikittools, launchctl
+Conflicts: wiki.qaq.fila
+Replaces: wiki.qaq.fila
+Filename: ./debs/roothide/com.mlgm.fila_1.2.4_iphoneos-arm64e.deb
+Size: 25488284
+MD5sum: cbce5a55c72d8b343af615f26389ca68
+SHA1: 4dc8767001a892b2ce1d704ef529b80f27591d26
+SHA256: 2ed2ff6e35b4744eb55f96d224e3973a2dbea3d026001e064312b45e305399ae
+Section: Utilities
+Priority: optional
+Description: Fila 文件管理器典藏版
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Icon: https://mlgm66.github.io/icon/fila.png
+Name: Fila
+
 Package: com.mlgm.filzacrack
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -3680,6 +3720,40 @@ Size: 1392376
 MD5sum: 87af477825003ae7f723e78721e37c12
 SHA1: 9e15bfcfd9d534ccbbf0fe5f11c0b7929e7d4407
 SHA256: 3240b1c725b48ae8db4dc7b04c3e789e92ea6a3587d39129d1b4cecb2b2ebff7
+Section: Tweaks
+Description: 让 AI 智能体操控设备，查看界面、点击控件、输入文字、自动化调试。
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/mobile-use.png
+Name: Mobile Use
+
+Package: com.mlgm.mobileuse
+Version: 1.1
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 4568
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader (>= 2.2.3), ldid
+Filename: ./debs/rootless/com.mlgm.mobileuse_1.1_iphoneos-arm64.deb
+Size: 1398718
+MD5sum: 9722dfcd690efe3286fc02537cc702bd
+SHA1: d497f519a864fdfd46f286f3444f3e95eaaa348c
+SHA256: ad9a337f54f71cd1f2d56c0673ee7aba6f910dfc7c9b1686900f62f4bbee5812
+Section: Tweaks
+Description: 让 AI 智能体操控设备，查看界面、点击控件、输入文字、自动化调试。
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/mobile-use.png
+Name: Mobile Use
+
+Package: com.mlgm.mobileuse
+Version: 1.1
+Architecture: iphoneos-arm64e
+Maintainer: mlgm
+Installed-Size: 4568
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader (>= 2.2.3), ldid
+Filename: ./debs/roothide/com.mlgm.mobileuse_1.1_iphoneos-arm64e.deb
+Size: 1397020
+MD5sum: 952ac0e040ae34a10549956fad4a14b8
+SHA1: 9ae58d51dcf4d45e11504000b10d27241b8e0f0d
+SHA256: 1aa1b4706bca1a83b6d564beaa403f8d7cbf51b2e59390e7cc7adb5195b5e31c
 Section: Tweaks
 Description: 让 AI 智能体操控设备，查看界面、点击控件、输入文字、自动化调试。
 Author: mlgm
