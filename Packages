@@ -466,6 +466,42 @@ Author: mlgm
 Icon: https://mlgm66.github.io/icon/actra.png
 Name: Actra
 
+Package: com.mlgm.actra
+Version: 2.0.1
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 4312
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, launchctl
+Conflicts: com.example.actra-plugin
+Filename: ./debs/rootless/com.mlgm.actra_2.0.1_iphoneos-arm64.deb
+Size: 913656
+MD5sum: 79146966f4a23d77179c02f84e258fc5
+SHA1: 464cd64c93f703cd2910a5336752ee020e78d562
+SHA256: bb062c492330aae40b53e2300e62a6a4e92d53c0bbc912e5dbc689788ef661e2
+Section: Tweaks
+Description: 手势与事件自动化工具
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/actra.png
+Name: Actra
+
+Package: com.mlgm.actra
+Version: 2.0.1
+Architecture: iphoneos-arm64e
+Maintainer: mlgm
+Installed-Size: 4312
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, launchctl
+Conflicts: com.example.actra-plugin
+Filename: ./debs/roothide/com.mlgm.actra_2.0.1_iphoneos-arm64e.deb
+Size: 911166
+MD5sum: 7921c3ece63f2a954bf899eef86b19f7
+SHA1: 074bc9336e9632069bd2a1ac20e3c0f693287940
+SHA256: a6e7f37d004bbc3baff3b374277a3fc1bd337be3e26b2eb04390ee28f79863fc
+Section: Tweaks
+Description: 手势与事件自动化工具
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/actra.png
+Name: Actra
+
 Package: com.mlgm.airdropx
 Version: 1.0.2
 Architecture: iphoneos-arm64
@@ -1135,6 +1171,42 @@ Author: mlgm
 Icon: https://mlgm66.github.io/icon/clippa.png
 Name: Clippa
 
+Package: com.mlgm.clippa
+Version: 1.3.1
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 5116
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Filename: ./debs/rootless/com.mlgm.clippa_1.3.1_iphoneos-arm64.deb
+Size: 808152
+MD5sum: 15f6160a86af7ca11e6985d9dfad318d
+SHA1: 9b7794447f1b99291f3d7b6a9d073ba51825aa22
+SHA256: db5e36e3406cab68d5f852b9ae4a4eeeac4ee50421d846a117a49dbdc63243be
+Section: Tweaks
+Priority: optional
+Description: 截图与悬浮贴图工具。
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+Name: Clippa
+
+Package: com.mlgm.clippa
+Version: 1.3.1
+Architecture: iphoneos-arm64e
+Maintainer: mlgm
+Installed-Size: 5116
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Filename: ./debs/roothide/com.mlgm.clippa_1.3.1_iphoneos-arm64e.deb
+Size: 807652
+MD5sum: d2a6c16d25f413bf805fb31da083cea2
+SHA1: 3bd06169ed36b7d0281ad72a48e77ad9001c5c56
+SHA256: 32f0bf14c2e863e010e7260ca7665094b91f99d435a9a9e7748011b40bb618d4
+Section: Tweaks
+Priority: optional
+Description: 截图与悬浮贴图工具。
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
+Name: Clippa
+
 Package: com.mlgm.clippa.shells
 Version: 1.0
 Architecture: iphoneos-arm64
@@ -1716,6 +1788,46 @@ Size: 25488284
 MD5sum: cbce5a55c72d8b343af615f26389ca68
 SHA1: 4dc8767001a892b2ce1d704ef529b80f27591d26
 SHA256: 2ed2ff6e35b4744eb55f96d224e3973a2dbea3d026001e064312b45e305399ae
+Section: Utilities
+Priority: optional
+Description: Fila 文件管理器典藏版
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Icon: https://mlgm66.github.io/icon/fila.png
+Name: Fila
+
+Package: com.mlgm.fila
+Version: 1.2.5
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 101892
+Depends: firmware (>= 15.0), uikittools, launchctl
+Conflicts: wiki.qaq.fila
+Replaces: wiki.qaq.fila
+Filename: ./debs/rootless/com.mlgm.fila_1.2.5_iphoneos-arm64.deb
+Size: 25777746
+MD5sum: 03a54b40ffea5e9666e2d49d44e32493
+SHA1: bca550f188462950057c81aae0df1873534b1240
+SHA256: 32198293e7fbfbce4de7ae6a040806e9b068f91e90601d650489ed8d12dcdb5f
+Section: Utilities
+Priority: optional
+Description: Fila 文件管理器典藏版
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Icon: https://mlgm66.github.io/icon/fila.png
+Name: Fila
+
+Package: com.mlgm.fila
+Version: 1.2.5
+Architecture: iphoneos-arm64e
+Maintainer: mlgm
+Installed-Size: 101892
+Depends: firmware (>= 15.0), uikittools, launchctl
+Conflicts: wiki.qaq.fila
+Replaces: wiki.qaq.fila
+Filename: ./debs/roothide/com.mlgm.fila_1.2.5_iphoneos-arm64e.deb
+Size: 25772298
+MD5sum: 2b6274eebfff500307d3d4f6e67c2245
+SHA1: 5dd814ad22e420744613bff2dc3a0f3c27013c86
+SHA256: 9de8a4581199ccd0bc3c546bc1ab378dcfaa8ebbc5381ce935970c02c1a07321
 Section: Utilities
 Priority: optional
 Description: Fila 文件管理器典藏版
