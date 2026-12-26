@@ -502,6 +502,42 @@ Author: mlgm
 Icon: https://mlgm66.github.io/icon/actra.png
 Name: Actra
 
+Package: com.mlgm.actra
+Version: 2.1
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 4420
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, launchctl
+Conflicts: com.example.actra-plugin
+Filename: ./debs/rootless/com.mlgm.actra_2.1_iphoneos-arm64.deb
+Size: 937086
+MD5sum: f25451a866545e8ed53c8e7121e09458
+SHA1: 8e9bd453f7b06bbbd3dba5d7331f9d63fbd75e18
+SHA256: 7fb362af296df0b4eed7cd2d9d84bef1d53388f2b19848a9cea60326857178af
+Section: Tweaks
+Description: 手势与事件自动化工具
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/actra.png
+Name: Actra
+
+Package: com.mlgm.actra
+Version: 2.1
+Architecture: iphoneos-arm64e
+Maintainer: mlgm
+Installed-Size: 4420
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, launchctl
+Conflicts: com.example.actra-plugin
+Filename: ./debs/roothide/com.mlgm.actra_2.1_iphoneos-arm64e.deb
+Size: 934296
+MD5sum: 5faa4aac9400c7ec1240e5861b7fc67c
+SHA1: e5503e3a4c21648d64fc9fbf2c7ae387062e42d7
+SHA256: 1e135bea7bb872ff502e7fc969d52f97e41987c49a0f21d6de7fa11d3aa481ae
+Section: Tweaks
+Description: 手势与事件自动化工具
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/actra.png
+Name: Actra
+
 Package: com.mlgm.airdropx
 Version: 1.0.2
 Architecture: iphoneos-arm64
@@ -1828,6 +1864,46 @@ Size: 25772298
 MD5sum: 2b6274eebfff500307d3d4f6e67c2245
 SHA1: 5dd814ad22e420744613bff2dc3a0f3c27013c86
 SHA256: 9de8a4581199ccd0bc3c546bc1ab378dcfaa8ebbc5381ce935970c02c1a07321
+Section: Utilities
+Priority: optional
+Description: Fila 文件管理器典藏版
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Icon: https://mlgm66.github.io/icon/fila.png
+Name: Fila
+
+Package: com.mlgm.fila
+Version: 1.2.8
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 102172
+Depends: firmware (>= 15.0), uikittools, com.icli.icli (>= 1.2.0)
+Conflicts: wiki.qaq.fila
+Replaces: wiki.qaq.fila
+Filename: ./debs/rootless/com.mlgm.fila_1.2.8_iphoneos-arm64.deb
+Size: 25876552
+MD5sum: c5efe78ae3594b0c54c50c0a68d8d980
+SHA1: 38982e5fcc15ffb205624f5ad5266d5cadbd617d
+SHA256: 43c922f9d215e20a250f07bb4d9faf058824aa62cd2670d5efc6b1728c5e7531
+Section: Utilities
+Priority: optional
+Description: Fila 文件管理器典藏版
+Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+Icon: https://mlgm66.github.io/icon/fila.png
+Name: Fila
+
+Package: com.mlgm.fila
+Version: 1.2.8
+Architecture: iphoneos-arm64e
+Maintainer: mlgm
+Installed-Size: 102172
+Depends: firmware (>= 15.0), uikittools, com.icli.icli (>= 1.2.0)
+Conflicts: wiki.qaq.fila
+Replaces: wiki.qaq.fila
+Filename: ./debs/roothide/com.mlgm.fila_1.2.8_iphoneos-arm64e.deb
+Size: 25874638
+MD5sum: b9dfadf272dd23bef5e2e3a430357c07
+SHA1: cb4b7ebe886ea64ae14694746815647443a34b52
+SHA256: 09c336feb9f0b4b556adcccb2313864354657aa9e8cc69f624d9ca277e9c19c6
 Section: Utilities
 Priority: optional
 Description: Fila 文件管理器典藏版
