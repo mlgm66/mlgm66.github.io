@@ -4863,6 +4863,50 @@ Icon: https://mlgm66.github.io/icon/pullover.png
 Name: PullOver X
 Sileodepiction: https://mlgm66.github.io/depictions/com.mlgm.pulloverx/depiction.json
 
+Package: com.mlgm.pulloverx
+Version: 2.0.2
+Architecture: iphoneos-arm64
+Maintainer: mlgm
+Installed-Size: 1924
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader (>= 2.2.3), com.opa334.altlist
+Conflicts: com.c1d3r.pulloverpro
+Replaces: com.c1d3r.pulloverpro
+Filename: ./debs/rootless/com.mlgm.pulloverx_2.0.2_iphoneos-arm64.deb
+Size: 585600
+MD5sum: 8699614d1c78bb64df97454b09058adc
+SHA1: 8d76f7c6e51b077b123e4b5e48015305b79c0bbe
+SHA256: ffe47f985cb8dc91c51eaf6870073241db11d74c53bdd5b3cf0f9215be7408f1
+Section: Tweaks
+Priority: optional
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Author: mlgm
+Dev: mlgm
+Icon: https://mlgm66.github.io/icon/pullover.png
+Name: PullOver X
+Sileodepiction: https://mlgm66.github.io/depictions/com.mlgm.pulloverx/depiction.json
+
+Package: com.mlgm.pulloverx
+Version: 2.0.2
+Architecture: iphoneos-arm64e
+Maintainer: mlgm
+Installed-Size: 1904
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader (>= 2.2.3), com.opa334.altlist
+Conflicts: com.c1d3r.pulloverpro
+Replaces: com.c1d3r.pulloverpro
+Filename: ./debs/roothide/com.mlgm.pulloverx_2.0.2_iphoneos-arm64e.deb
+Size: 581274
+MD5sum: 3ba3d08f36f607e5339e8c5a58f89b1a
+SHA1: efa1324440ed004af25718b100b480c53e4e431e
+SHA256: 01dce95f8598e71b0e12b89f0309a4eb8477d7901a19d942c712c3894ff4b53e
+Section: Tweaks
+Priority: optional
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Author: mlgm
+Dev: mlgm
+Icon: https://mlgm66.github.io/icon/pullover.png
+Name: PullOver X
+Sileodepiction: https://mlgm66.github.io/depictions/com.mlgm.pulloverx/depiction.json
+
 Package: com.mlgm.taploom
 Version: 1.0
 Architecture: iphoneos-arm64
